@@ -40,6 +40,10 @@ Eaque voluptatum nisi corrupti ad et. Dignissimos recusandae nemo vel in dolorib
 
 Eaque voluptatum nisi corrupti ad et. Dignissimos recusandae nemo vel in doloribus eos. Distinctio dolor corporis et sed officia. Similique alias vero officiis rerum sed laborum.
 
+#### 》》Mods übersetzen [Anleitung]
+
+Eaque voluptatum nisi corrupti ad et. Dignissimos recusandae nemo vel in doloribus eos. Distinctio dolor corporis et sed officia. Similique alias vero officiis rerum sed laborum.
+
 # [ 02 // MODDING ]
 
 Für alle Ranyons, die neu beim Modding sind - und falls ich mal wieder vergessen habe, wie was geht - eine kleine Sammlung.
