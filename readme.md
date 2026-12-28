@@ -4,13 +4,17 @@
 
 # [ 01 // CYBERPUNK 2077 ]
 
-<sub>Open-World-Rollenspiel von CD Projekt Red, das im Dezember 2020 erschien und in der dystopischen Metropole Night City spielt. Du schlüpft in die Rolle von V, der*die sich in einer Cyberware-Ära durch Gigs, Verbrechen und Konzernverschwörungen schlägt. Systemkritische tiefe Story mit bis zu sechs möglichen Ausgängen.
-Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiterung Phantom Liberty grundlegend überarbeitet und gilt als solides, viel modifiziertes Spiel.</sub>
+<sub>Open-World-Rollenspiel von CD Projekt Red, das im Dezember 2020 erschien und in der dystopischen Metropole Night City spielt. Du schlüpft in die Rolle von V, der*die sich in einer Cyberware-Ära durch Gigs, Verbrechen und Konzernverschwörungen schlägt. Systemkritische und tiefe Story mit bis zu sechs möglichen Ausgängen.
+Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiterung Phantom Liberty grundlegend überarbeitet und gilt als solides, viel modifiziertes Spiel. Mit dabei unter anderem Keanu Reeves und Idris Elba.</sub>
+> [!INFO]
+> <sub>CD Prokjekt Red gibt dir die Möglichkeit dein Vanilla-Spiel mit ein paar ausgewählten Mods anzupassen. 
+> <sub>Moddinganfänger können auch Collections von Nexus mit Vortex spielen.
+> <sub>Kuratierte Modlisten laufen über MO2 und werden auf Wabbajack bereit gestellt.</sub><br><br>
 
 
 ## [ // Punk City ]
 
-<sub>PunkCity ist eine Wabbajack-Modliste von Rei für Cyberpunk 2077. Seit Mai 2026 ist sie verfügbar und auf ein deutlich härteres, immersiveres Spielerlebnis setzt. Der Untertitel "die Stadt schuldet dir nichts" fasst das Konzept zusammen: Bedürfnisse des Körpers, dein Ruf, gefährliche Straßen und ein reagierendes Night City statt eines reinen Power-Fantasie-Spiels. Die Installation erfordert eine saubere Neuinstallation des Spiels, aktuelle Treiber und das Starten über Mod Organizer 2, da der direkte Start über Steam die Mods umgehen würde.
+<sub>PunkCity ist eine Modliste von Author Rei. Seit Mai 2026 ist sie auf Wabbajack verfügbar und auf ein deutlich härteres, immersiveres Spielerlebnis ausgelegt. "Die Stadt schuldet dir nichts", fasst das Konzept zusammen: Bedürfnisse deines Körpers und deiner Psyche, dein Ruf, gefährliche Straßen und ein reagierendes Night City statt eines reinen Power-Fantasie-Spiels.
 > [!NOTE]
 > <sub>- Spielversion 2.5 (2.51 ist in Arbeit)</sub><br>
 > <sub>- Aktive Community auf Discord.</sub><br>
