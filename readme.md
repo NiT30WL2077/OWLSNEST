@@ -8,7 +8,10 @@ ich sammel hier meine Projekte, Dateien und Anleitungen. Zuallererst für mich. 
 
 ## [ // Punk City *by Rei* ]
 
-Eaque voluptatum nisi corrupti ad et. Dignissimos recusandae nemo vel in doloribus eos. Distinctio dolor corporis et sed officia. Similique alias vero officiis rerum sed laborum.
+* Spielversion 2.5 [2.51 in Arbeit]
+* Aktive Community auf Discord
+* "LorePunk" - RPG-Lorefriendly und sehr immersive Wabbajack-Liste
+* Eigene exklusive Patches und Fixes
 
 ### [ // Übersetzung der Modliste ]
 
