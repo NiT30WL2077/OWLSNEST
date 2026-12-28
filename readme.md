@@ -35,6 +35,20 @@ Eaque voluptatum nisi corrupti ad et. Dignissimos recusandae nemo vel in dolorib
 
 Eaque voluptatum nisi corrupti ad et. Dignissimos recusandae nemo vel in doloribus eos. Distinctio dolor corporis et sed officia. Similique alias vero officiis rerum sed laborum.
 
-# [ 02 // SKYRIM ]
+# [ 02 // MODDING ]
 
-# [ 03 // MODDING GRUNDLAGEN UND KNIFFE ]
+Für alle Ranyons, die neu beim Modding sind - und falls ich mal wieder vergessen habe, wie was geht - eine kleine Sammlung.
+
+## [ // STEAM ]
+
+### [ // Spiel vor Updates sichern ]
+
+Text 
+
+### [ // Cyberpunk Downgrade ]
+
+Text
+
+## [ // MO2 oder Vortex ]
+
+Text
