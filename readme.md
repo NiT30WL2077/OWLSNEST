@@ -6,7 +6,12 @@ ich sammel hier meine Projekte, Dateien und Anleitungen. Zuallererst für mich. 
 
 # [ 01 // CYBERPUNK 2077 ]
 
-## [ // Punk City *by Rei* ]
+Open-World-Rollenspiel von CD Projekt Red, das im Dezember 2020 erschien und in der dystopischen Metropole Night City spielt. Du schlüpft in die Rolle von V, der*die sich in einer Cyberware-Ära durch Gigs, Verbrechen und Konzernverschwörungen schlägt. Systemkritische tiefe Story mit bis zu sechs möglichen Ausgängen.
+Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiterung Phantom Liberty grundlegend überarbeitet und gilt als solides, viel modifiziertes Spiel.
+
+## [ // Punk City ]
+
+PunkCity ist eine Wabbajack-Modliste von Rei für Cyberpunk 2077, die seit Mai 2026 verfügbar ist und auf ein deutlich härteres, immersiveres Spielerlebnis setzt. Der Untertitel "die Stadt schuldet dir nichts" fasst das Konzept zusammen: Bedürfnisse des Körpers, dein Ruf, gefährliche Straßen und ein reagierendes Night City statt eines reinen Power-Fantasie-Spiels. Die Installation erfordert eine saubere Neuinstallation des Spiels, aktuelle Treiber und das Starten über Mod Organizer 2, da der direkte Start über Steam die Mods umgehen würde.
 
 * Spielversion 2.5 [2.51 ist in Arbeit]
 * Aktive Community auf Discord.
@@ -49,6 +54,18 @@ Text
 
 Text
 
-## [ // MO2 oder Vortex ]
+## [ // NEXUS MODS ]
 
-Text
+Nexus Mods ist eine der größten Mod-Plattformen für PC-Spiele und hostet Millionen von Mods für Titel wie Skyrim, Fallout oder Cyberpunk 2077. Die Seite bietet neben dem Hosting auch eigene Tools wie den Mod Manager Vortex und die "Collections" an, mit denen sich ganze Mod-Pakete weitergeben lassen. Alle Dateien werden vor dem Upload von der Plattform gescannt, was sie für viele zur ersten Anlaufstelle beim Modding macht.
+
+### [ // Vortex ]
+
+Vortex ist der offizielle Mod Manager von Nexus Mods und gilt als besonders einsteigerfreundlich. Er verlinkt Mods in den Spielordner, statt sie hineinzukopieren, und versucht Konflikte über ein Regelwerk zu lösen. Allerdings verzichtet er auf die volle Dateikontrolle und das isolierte Profilsystem von MO2, weshalb erfahrene Modder oft später auf MO2 umsteigen.
+
+## [ // MO2 ]
+
+Mod Organizer 2 ist ein leistungsstarker Mod Manager, der Mods in einem virtuellen Dateisystem kapselt und so den Spielordner unberührt lässt. Er unterstützt mehrere getrennte Profile, zeigt Dateikonflikte mod? pro Datei an und ist der De-facto-Standard für große Modlisten. Die steilere Lernkurve zahlt sich durch Stabilität und Kontrolle aus, besonders bei hunderten von Mods.
+
+## [ // Wabbajack ]
+
+Wabbajack ist ein automatisierter Installer für kuratierte Modlisten, der die nötigen Dateien von Quellen wie Nexus Mods herunterlädt und zusammen mit der richtigen Konfiguration einrichtet. Die meisten Listen werden als portable MO2-Instanz ausgeliefert, sodass sich technisch versierte Nutzer nachträglich noch anpassen können. Der Clou: Lösen lässt sich ein mehrstündiger Installationsmarathon damit auf einen Klick, nur die spätere manuelle Änderung der Liste ist eingeschränkt.
