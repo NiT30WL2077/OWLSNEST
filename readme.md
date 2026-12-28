@@ -11,8 +11,7 @@ Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiteru
 
 ## [ // Punk City ]
 
-<summary>PunkCity ist eine Wabbajack-Modliste von Rei für Cyberpunk 2077</summary>
-Seit Mai 2026 ist sie verfügbar und auf ein deutlich härteres, immersiveres Spielerlebnis setzt. Der Untertitel "die Stadt schuldet dir nichts" fasst das Konzept zusammen: Bedürfnisse des Körpers, dein Ruf, gefährliche Straßen und ein reagierendes Night City statt eines reinen Power-Fantasie-Spiels. Die Installation erfordert eine saubere Neuinstallation des Spiels, aktuelle Treiber und das Starten über Mod Organizer 2, da der direkte Start über Steam die Mods umgehen würde.</details>
+PunkCity ist eine Wabbajack-Modliste von Rei für Cyberpunk 2077. Seit Mai 2026 ist sie verfügbar und auf ein deutlich härteres, immersiveres Spielerlebnis setzt. Der Untertitel "die Stadt schuldet dir nichts" fasst das Konzept zusammen: Bedürfnisse des Körpers, dein Ruf, gefährliche Straßen und ein reagierendes Night City statt eines reinen Power-Fantasie-Spiels. Die Installation erfordert eine saubere Neuinstallation des Spiels, aktuelle Treiber und das Starten über Mod Organizer 2, da der direkte Start über Steam die Mods umgehen würde.</details>
 
 * Spielversion 2.5 [2.51 ist in Arbeit]
 * Aktive Community auf Discord.
