@@ -7,9 +7,9 @@
 <sub>Open-World-Rollenspiel von CD Projekt Red, das im Dezember 2020 erschien und in der dystopischen Metropole Night City spielt. Du schlüpft in die Rolle von V, der*die sich in einer Cyberware-Ära durch Gigs, Verbrechen und Konzernverschwörungen schlägt. Systemkritische und tiefe Story mit bis zu sechs möglichen Ausgängen.
 Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiterung Phantom Liberty grundlegend überarbeitet und gilt als solides, viel modifiziertes Spiel. Mit dabei unter anderem Keanu Reeves und Idris Elba.</sub>
 > [!NOTE]
-> <sub>CD Prokjekt Red gibt dir die Möglichkeit dein Vanilla-Spiel mit ein paar ausgewählten Mods anzupassen.</sub><br>
-> <sub>Moddinganfänger können auch Collections von Nexus mit Vortex spielen.</sub><br>
-> <sub>Kuratierte Modlisten laufen über MO2 und werden auf Wabbajack bereit gestellt.</sub><br><br>
+> <sub>CD Prokjekt Red gibt dir die Möglichkeit dein Vanilla-Spiel mit ein paar ausgewählten Mods anzupassen. Moddinganfänger können auch Collections von Nexus mit Vortex spielen. Kuratierte Modlisten laufen über MO2 und werden auf Wabbajack bereit gestellt.</sub>
+<br>
+<br>
 
 
 ## [ // Punk City ]
