@@ -14,7 +14,7 @@ Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiteru
 
 ## [ .. // Punk City ]
 
-> <sub>- Spielversion 2.5 (2.51 ist in Arbeit)</sub><br>
+'Spielversion 2.5 (2.51 ist in Arbeit)'
 > <sub>- Aktive Community auf Discord.</sub><br>
 > <sub>- "LorePunk" - RPG-Lorefriendly und sehr immersive Wabbajack-Liste</sub><br>
 > <sub>- Richtig herausfordernd. Realistische und regierende Welt, nicht einfach Gegner hochgelevelt. Schwierigkeit kommt aus der Abstimmung verschiedener Mods (Dark Future...)</sub><br>
