@@ -1,18 +1,25 @@
 ### *F Ü R . A L L E . R A N Y O N S*
+<sub>Meine Sammlung an gefährlichem Halbwissen zu meinen Projekte, Dateien und Anleitungen. Zuallererst für mich. Aber vielleicht ist ja auch für dich was dabei.</sub>
 
-Hallöchen,
-
-ich sammel hier meine Projekte, Dateien und Anleitungen. Zuallererst für mich. Aber vielleicht ist ja auch für dich was dabei.
 
 # [ 01 // CYBERPUNK 2077 ]
 
-Open-World-Rollenspiel von CD Projekt Red, das im Dezember 2020 erschien und in der dystopischen Metropole Night City spielt. Du schlüpft in die Rolle von V, der*die sich in einer Cyberware-Ära durch Gigs, Verbrechen und Konzernverschwörungen schlägt. Systemkritische tiefe Story mit bis zu sechs möglichen Ausgängen.
-Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiterung Phantom Liberty grundlegend überarbeitet und gilt als solides, viel modifiziertes Spiel.
+<sub>Open-World-Rollenspiel von CD Projekt Red, das im Dezember 2020 erschien und in der dystopischen Metropole Night City spielt. Du schlüpft in die Rolle von V, der*die sich in einer Cyberware-Ära durch Gigs, Verbrechen und Konzernverschwörungen schlägt. Systemkritische tiefe Story mit bis zu sechs möglichen Ausgängen.
+Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiterung Phantom Liberty grundlegend überarbeitet und gilt als solides, viel modifiziertes Spiel.</sub>
+
 
 ## [ // Punk City ]
 
-PunkCity ist eine Wabbajack-Modliste von Rei für Cyberpunk 2077. Seit Mai 2026 ist sie verfügbar und auf ein deutlich härteres, immersiveres Spielerlebnis setzt. Der Untertitel "die Stadt schuldet dir nichts" fasst das Konzept zusammen: Bedürfnisse des Körpers, dein Ruf, gefährliche Straßen und ein reagierendes Night City statt eines reinen Power-Fantasie-Spiels. Die Installation erfordert eine saubere Neuinstallation des Spiels, aktuelle Treiber und das Starten über Mod Organizer 2, da der direkte Start über Steam die Mods umgehen würde.</details>
+<sub>PunkCity ist eine Wabbajack-Modliste von Rei für Cyberpunk 2077. Seit Mai 2026 ist sie verfügbar und auf ein deutlich härteres, immersiveres Spielerlebnis setzt. Der Untertitel "die Stadt schuldet dir nichts" fasst das Konzept zusammen: Bedürfnisse des Körpers, dein Ruf, gefährliche Straßen und ein reagierendes Night City statt eines reinen Power-Fantasie-Spiels. Die Installation erfordert eine saubere Neuinstallation des Spiels, aktuelle Treiber und das Starten über Mod Organizer 2, da der direkte Start über Steam die Mods umgehen würde.
+> [!NOTE]
+> <sub>- Spielversion 2.5 (2.51 ist in Arbeit)</sub><br>
+> <sub>- Aktive Community auf Discord.</sub><br>
+> <sub>- "LorePunk" - RPG-Lorefriendly und sehr immersive Wabbajack-Liste</sub><br>
+> <sub>- Richtig herausfordernd. Realistische und regierende Welt, nicht einfach Gegner hochgelevelt. Schwierigkeit kommt aus der Abstimmung verschiedener Mods (Dark Future...)</sub><br>
+> <sub>- Eigene exklusive Patches und Fixes</sub><br>
 
+
+Übersicht:
 * Spielversion 2.5 [2.51 ist in Arbeit]
 * Aktive Community auf Discord.
 * "LorePunk" - RPG-Lorefriendly und sehr immersive Wabbajack-Liste
