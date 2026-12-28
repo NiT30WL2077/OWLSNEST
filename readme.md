@@ -14,11 +14,11 @@ Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiteru
 
 ## [ .. // Punk City ]
 
-`Für Cyberpunk 2077 Versiob 2.5 (2.51 ist in Arbeit)`
-`Aktive Community auf Discord.`
-`"LorePunk" - RPG-Lorefriendly`
-`Exklusive Patches und Fixes'
-'fein kuratiert'
+`Für Cyberpunk 2077 Version 2.5 (2.51 ist in Arbeit)`<br>
+`Aktive Community auf Discord.`<br>
+`"LorePunk" - RPG-Lorefriendly`<br>
+`Exklusive Patches und Fixes'<br>
+'feine Auswahl und genau kuratiert'<br>
 
 <sub>PunkCity ist eine Modliste von Author Rei. Seit Mai 2026 ist sie auf Wabbajack verfügbar und auf ein deutlich härteres, immersiveres Spielerlebnis ausgelegt. "Die Stadt schuldet dir nichts", fasst das Konzept zusammen: Bedürfnisse deines Körpers und deiner Psyche, dein Ruf, gefährliche Straßen und ein reagierendes Night City statt eines reinen Power-Fantasie-Spiels.
 
