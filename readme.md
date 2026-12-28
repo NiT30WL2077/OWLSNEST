@@ -15,7 +15,7 @@ Nach einem holprigen Start wurde das Spiel durch den Patch 2.0 und die Erweiteru
 ## [ .. // Punk City ]
 
 `Cyberpunk 2077 Version 2.5`<br>
-<up>*2.51 ist in Arbeit*</up><br>
+<sup>*2.51 ist in Arbeit*</sup><br>
 `Aktive Community auf Discord.`<br>
 `"LorePunk" - RPG-Lorefriendly`<br>
 `Exklusive Patches und Fixes`<br>
